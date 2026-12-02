@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Contact Zaara Ismailjee.">
+<title>Contact | Zaara Ismailjee</title>
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link href="css/bootstrap.min.css" rel="stylesheet">
+<link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<nav class="navbar navbar-expand-lg site-nav sticky-top" aria-label="Main navigation">
+  <div class="container">
+    <a class="navbar-brand brand" href="index.html">Zaara Ismailjee</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="mainNav"><ul class="navbar-nav ms-auto"><li class="nav-item"><a class="nav-link" href="index.html">Home</a></li><li class="nav-item"><a class="nav-link" href="about.html">About Me</a></li><li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li><li class="nav-item"><a class="nav-link" href="skills.html">Skills &amp; Resume</a></li><li class="nav-item"><a class="nav-link active" href="contact.html" aria-current="page">Contact</a></li></ul></div>
+  </div>
+</nav>
+<main id="main">
+<header class="page-header py-5"><div class="container"><p class="eyebrow mb-1">Say hello</p><h1 class="display-5">Contact</h1></div></header>
+
+<section class="container py-5">
+  <div class="row gy-5 gx-lg-5">
+    <div class="col-lg-5">
+      <h2>Let&rsquo;s connect</h2>
+      <p class="text-muted-ink">I&rsquo;m open to internships, design and web projects, and conversations about UX, civic tech and access to justice.</p>
+      <ul class="list-unstyled mt-4">
+        <li class="mb-3"><span class="fw-semibold d-block">Email</span><a href="mailto:zismail1@umbc.edu">zismail1@umbc.edu</a></li>
+        <li class="mb-3"><span class="fw-semibold d-block">School</span>University of Maryland, Baltimore County</li>
+        <li class="mb-3"><span class="fw-semibold d-block">Location</span>Maryland, USA</li>
+      </ul>
+    </div>
+    <div class="col-lg-7">
+      <div class="card"><div class="card-body p-4">
+        <h2 class="h4 mb-3">Send a message</h2>
+        <form id="contact-form" novalidate>
+          <div class="mb-3">
+            <label for="name" class="form-label">Your name</label>
+            <input type="text" class="form-control" id="name" name="name" autocomplete="name" required>
+            <div class="invalid-feedback">Please enter your name.</div>
+          </div>
+          <div class="mb-3">
+            <label for="email" class="form-label">Your email</label>
+            <input type="email" class="form-control" id="email" name="email" autocomplete="email" required>
+            <div class="invalid-feedback">Please enter a valid email address.</div>
+          </div>
+          <div class="mb-3">
+            <label for="message" class="form-label">Message</label>
+            <textarea class="form-control" id="message" name="message" rows="5" required></textarea>
+            <div class="invalid-feedback">Please write a short message.</div>
+          </div>
+          <button type="submit" class="btn btn-plum">Send message</button>
+          <p id="form-status" class="mt-3 mb-0 text-muted-ink" role="status" aria-live="polite"></p>
+          <p class="small text-muted-ink mt-2 mb-0">This opens your email app with the message ready to send.</p>
+        </form>
+      </div></div>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer py-4 mt-5">
+  <div class="container d-flex flex-column flex-md-row justify-content-between gap-2">
+    <p class="mb-0">&copy; <span id="year">2026</span> Zaara Ismailjee &middot; Built with Bootstrap for IS 202 at UMBC</p>
+    <p class="mb-0"><a href="mailto:zismail1@umbc.edu">zismail1@umbc.edu</a></p>
+  </div>
+</footer>
+<script src="js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
